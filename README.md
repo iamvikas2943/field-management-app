@@ -1,16 +1,44 @@
-# React + Vite
+# Construction Field Management App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React.js web application built as part of the Frontend Developer Intern selection task.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+React.js (Vite)
+React Router
+Tailwind CSS
+Context API
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Login Screen
+- Mock authentication
+- Email: test@test.com
+- Password: 123456
 
-## Expanding the ESLint configuration
+Project List
+- Static list of projects
+- Shows name, location, start date and status
+- Click project to open DPR form
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+DPR Form
+- Project selection
+- Date picker
+- Weather dropdown
+- Work description
+- Worker count
+- Photo upload (max 3 images)
+- Image preview
+- Form validation
+- Success message
+
+Responsive Design
+- Works on mobile, tablet and desktop
+
+## Installation
+
+Clone the repository
+git clone https://github.com/iamvikas2943/field-management-app/tree/main
+cd field-management-app
+npm install
+npm run dev
